@@ -21,5 +21,4 @@
 
 1. **Clona este repositorio:**
    ```bash
-   git clone [https://github.com/tu-usuario/tu-repositorio-wordle.git](https://github.com/tu-usuario/tu-repositorio-wordle.git)
-   cd tu-repositorio-wordle
+   git clone https://github.com/techNico-Escolano/Wordle_TerminalGame.git
